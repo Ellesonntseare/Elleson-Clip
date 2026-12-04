@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#0B1220">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ELLESON CLIP"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:textColor="#F1F5F9" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            android:layout_marginTop="6dp"
+            android:text="Share a link → Elleson Clip → automatic background download."
+            android:textSize="14sp"
+            android:textColor="#94A3B8" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SERVER ADDRESS"
+            android:textColor="#94A3B8"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/serverField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="https://your-server.example"
+            android:inputType="textUri"
+            android:singleLine="true"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="SERVER API KEY"
+            android:textColor="#94A3B8"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/keyField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your private key"
+            android:inputType="textPassword"
+            android:singleLine="true"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="SHARED VIDEO URL"
+            android:textColor="#94A3B8"
+            android:textStyle="bold" />
+        <EditText
+            android:id="@+id/urlField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minLines="2"
+            android:maxLines="3"
+            android:gravity="top"
+            android:hint="Paste a link or share it from another app"
+            android:inputType="textMultiLine|textUri"
+            android:textColor="#F8FAFC"
+            android:textColorHint="#64748B" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="VIDEO QUALITY"
+            android:textColor="#94A3B8"
+            android:textStyle="bold" />
+        <Spinner
+            android:id="@+id/qualitySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="50dp" />
+        <CheckBox
+            android:id="@+id/autoShareCheck"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Auto-download when I share a link"
+            android:textColor="#CBD5E1"
+            android:checked="true" />
+        <Button
+            android:id="@+id/saveSettingsButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="16dp"
+            android:text="SAVE SERVER &amp; QUALITY"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+        <Button
+            android:id="@+id/downloadButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="10dp"
+            android:text="DOWNLOAD LINK NOW"
+            android:textAllCaps="false"
+            android:textStyle="bold" />
+        <ProgressBar
+            android:id="@+id/progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="9dp"
+            android:layout_marginTop="24dp"
+            android:progress="0"
+            android:max="100" />
+        <TextView
+            android:id="@+id/statusView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Ready. Share a link to get started."
+            android:textSize="14sp"
+            android:textColor="#CBD5E1" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="After setup, use Share → Elleson Clip in the other app. The download runs with a notification even after Elleson Clip closes. Supports public, accessible YouTube, Facebook and Instagram videos you have permission to save. Private, DRM-protected or restricted media are not supported."
+            android:textColor="#64748B"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
